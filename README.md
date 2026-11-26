@@ -9,7 +9,7 @@ Finance graduate in Stockholm building tools where **finance meets data and AI**
 
 #### Featured projects
 
-First public projects are in progress and will be pinned below as they ship.
+**[Nordic Earnings Quality Scanner](https://nordic-earnings-quality.vercel.app)**: which Nordic companies' profits are not backed by cash? A free screen of ~550 listed companies in SE, NO, DK and FI, built from official ESEF annual reports, with every figure linked to the source filing. [Code](https://github.com/MariusFrykhammar/nordic-earnings-quality)
 
 #### Toolkit
 `Python` `TypeScript` `SQL` `Excel/VBA` `Supabase` `Vercel` · financial modelling, DCF/LBO, fund analytics · building with Claude Code
